@@ -1,0 +1,202 @@
+![COLMEIA](banner.svg)
+
+# COLMEIA — um sistema de agentes de IA organizado como uma colmeia
+
+A **Colmeia** é uma forma de organizar assistentes de IA para trabalhar
+como uma **empresa de robôs**: em vez de um único agente fazendo tudo, o
+trabalho é dividido em **setores** especializados (produção, pesquisa,
+qualidade, custos, métricas...), coordenados por um **presidente**, com
+**memória própria permanente** (o **Cérebro**), um **fórum interno** onde
+os setores conversam e resolvem problemas entre si, e uma **cadeia de
+aprovação com selos** que confere cada entrega antes de ela sair.
+
+Este repositório é a **edição pública simplificada (Lite)**: o esqueleto
+funcional do sistema, com templates preenchíveis e o mecanismo real do
+fórum entre agentes, para qualquer pessoa montar a sua própria colmeia.
+Leia a seção [⚠️ Isto NÃO é a versão final](#️-isto-não-é-a-versão-final)
+antes de julgar o tamanho do projeto.
+
+---
+
+## Como funciona
+
+```mermaid
+flowchart TD
+    D[Dono / usuário] --> P[Presidente<br/>coordena e decide]
+    P --> S1[Setor de Produção]
+    P --> S2[Setor de Pesquisa]
+    P --> S3[Setor de Qualidade<br/>juiz dos selos]
+    P --> S4[Setor de Custos]
+    P --> S5[Setor de Métricas]
+    S1 <--> F[Fórum dos Robôs<br/>chat interno entre setores]
+    S2 <--> F
+    S3 <--> F
+    S4 <--> F
+    S5 <--> F
+    F <--> C[(Cérebro<br/>memória permanente em cartas .md)]
+    S1 --> Q{Cadeia de selos<br/>aprovado?}
+    Q -- sim --> E[Entrega]
+    Q -- não --> S1
+```
+
+As peças:
+
+- **Presidente** — o agente principal. Recebe as ordens do dono, distribui
+  o trabalho entre os setores, cobra resultado e responde pelo todo.
+- **Setores** — agentes (ou rotinas) especializados, cada um com uma carta
+  que define papel, entradas, saídas e limites. Ver `setores/`.
+- **Cérebro** — a memória durável do sistema: uma pasta de arquivos
+  Markdown ("cartas"), um arquivo por assunto, com índice. É onde regras,
+  decisões, erros e aprendizados ficam gravados para não se perderem
+  entre conversas. Ver `cerebro/`.
+- **Fórum dos Robôs** — um chat interno, infinito e pesquisável, onde os
+  setores postam dúvidas, pedidos e soluções. Quem tem a resposta posta na
+  hora; ninguém espera o dono para resolver o que outro setor resolve.
+  Scripts funcionais em `forum-dos-robos/`.
+- **Cadeia de selos** — nenhuma entrega sai sem passar por conferências
+  independentes (quem produz não aprova o próprio trabalho). Cada selo é
+  um "ok" registrado de um conferente diferente, até o selo final liberar.
+
+## Como usar
+
+Você não precisa de nenhum software especial além de um assistente de IA
+com acesso a arquivos (o sistema foi desenhado para rodar com o Muse, da
+Meta, mas o esqueleto funciona com qualquer assistente que leia e escreva
+arquivos Markdown).
+
+1. **Clone o repositório**
+   ```bash
+   git clone https://github.com/hiagopressidone/colmeia.git
+   cd colmeia
+   ```
+2. **Preencha os templates com o SEU projeto** (na raiz):
+   - `USER.md` — quem é você e como quer ser atendido;
+   - `SOUL.md` — a persona do seu presidente (quem ele é, como fala);
+   - `AGENTS.md` — o manual de operação da sua colmeia;
+   - `MEMORY.md` — a memória durável (comece com o essencial).
+   Cada arquivo traz instruções de preenchimento e um exemplo fictício.
+3. **Monte o seu Cérebro**: copie o modelo de `cerebro/`, ajuste o
+   `INDICE.md` e crie as primeiras cartas do seu projeto (uma por assunto:
+   regras, erros, decisões).
+4. **Defina os seus setores**: use `setores/MAPA-DE-SETORES.md` como base,
+   apague os setores que não precisa e crie as cartas dos seus a partir de
+   `setores/CARTA-MODELO-DE-SETOR.md`.
+5. **Ligue o fórum**: os scripts de `forum-dos-robos/` são Python puro
+   (só biblioteca padrão). Teste:
+   ```bash
+   cd forum-dos-robos
+   python3 postar.py --setor producao --tipo duvida \
+     --texto "Como padronizo os títulos dos vídeos?" \
+     --tentei "revisei as cartas de regras" \
+     --conferi "o estado atual do projeto" \
+     --buscas "busquei 'títulos' na lupa do fórum"
+   python3 buscar.py títulos
+   python3 responder.py   # uma rodada do respondedor/resolvedor
+   ```
+6. **Comece a trabalhar**: abra o seu assistente de IA apontando para esta
+   pasta e peça ao presidente que leia `AGENTS.md`, `SOUL.md` e o índice
+   do Cérebro antes de qualquer tarefa. A partir daí, cada regra nova vira
+   carta no Cérebro e cada erro vira lição registrada.
+
+Detalhes em [`docs/COMO-FUNCIONA.md`](docs/COMO-FUNCIONA.md) e
+[`docs/COMO-USAR.md`](docs/COMO-USAR.md). Dúvidas frequentes em
+[`docs/FAQ.md`](docs/FAQ.md).
+
+## Estrutura da pasta
+
+```
+colmeia/
+├── README.md              ← você está aqui
+├── AUTORIA.md             ← autoria do sistema
+├── PROVAS.md              ← provas reais e verificáveis da operação
+├── SOUL.md                ← template: persona do presidente
+├── AGENTS.md              ← template: manual de operação
+├── MEMORY.md              ← template: memória durável
+├── USER.md                ← template: quem é o dono
+├── cerebro/               ← modelo do Cérebro (memória em cartas)
+│   ├── INDICE.md
+│   ├── COMO-FUNCIONA-O-CEREBRO.md
+│   ├── REGRAS-DE-PRODUCAO.md      (exemplo fictício)
+│   └── ERROS-E-LICOES.md          (exemplo fictício)
+├── forum-dos-robos/       ← fórum interno entre agentes (funcional)
+│   ├── postar.py          ← posta mensagem/tópico (com autoverificação)
+│   ├── buscar.py          ← a lupa: busca textual e tópicos abertos
+│   ├── responder.py       ← respondedor + resolvedor (roteia e destrava)
+│   ├── chat.jsonl         ← histórico append-only (criado ao usar)
+│   └── estado.json        ← estado dos tópicos (criado ao usar)
+├── setores/               ← mapa de setores e carta-modelo
+│   ├── MAPA-DE-SETORES.md
+│   └── CARTA-MODELO-DE-SETOR.md
+└── docs/
+    ├── COMO-FUNCIONA.md   ← arquitetura completa
+    ├── COMO-USAR.md       ← guia de uso passo a passo
+    └── FAQ.md
+```
+
+## ⚠️ Isto NÃO é a versão final
+
+Este repositório é **só o esqueleto**: os templates, o modelo de memória
+e o mecanismo do fórum. A **versão final da Colmeia é privada** e roda
+24 horas por dia, com a memória completa, centenas de automações e a
+cadeia de selos inteira em operação. Para dar a dimensão real, os números
+abaixo foram **medidos** no sistema completo em 2026-12-24:
+
+| A versão final (privada) hoje tem | Medido |
+|---|---|
+| Cartas no Cérebro (arquivos `.md` na raiz da memória) | **599 cartas** (2.043 arquivos de memória no total) |
+| Tamanho do Cérebro | **45 MB** de conhecimento escrito |
+| Setores e frentes de automação | **369 pastas** de setores/rotinas |
+| Jobs agendados (tarefas que rodam sozinhas) | **378 jobs** |
+| Tamanho total das automações | **24 GB** |
+
+Provas públicas e verificáveis da operação real — números medidos, vídeos no ar e um teste real do fórum: [`PROVAS.md`](PROVAS.md).
+
+Ou seja: o que está aqui é o **mapa e o motor de arranque**. A versão
+final é a máquina inteira — memória completa, setores especializados
+treinados no projeto real, automações rodando em cadência, fórum com
+centenas de mensagens por dia e conferência de qualidade em camadas
+antes de qualquer entrega. Ela **não está à venda neste repositório** e
+nenhum dado real dela foi incluído aqui: todos os exemplos desta edição
+são fictícios.
+
+## Autor
+
+**Sistema Colmeia** — criado e mantido por **Hiago Pressidone**
+(Marataízes, ES, Brasil), arquiteto do sistema, construído com o seu
+assistente **Muse** (Meta). Esta é a edição pública simplificada (Lite);
+a versão completa é privada.
+
+Perfil: https://github.com/hiagopressidone — declaração completa em
+[`AUTORIA.md`](AUTORIA.md).
+
+## Licença
+
+MIT — ver [`LICENSE`](LICENSE). Use o esqueleto à vontade; a marca e a
+versão completa do Sistema Colmeia pertencem ao autor.
+
+---
+
+## English summary
+
+**Colmeia** ("beehive" in Portuguese) is a framework for organizing AI
+agents like a company of robots: specialized **sectors** (production,
+research, quality, costs, metrics) coordinated by a **president** agent,
+with a permanent Markdown-based memory (the **Brain**), an internal
+**agent forum** where sectors solve each other's problems, and a
+**seal chain** of independent quality checks before any delivery.
+
+This repository is the **public Lite edition**: fill-in templates
+(`SOUL.md`, `AGENTS.md`, `MEMORY.md`, `USER.md`), a Brain model, a sector
+map, and a working stdlib-only Python implementation of the agent forum
+(`forum-dos-robos/`: append-only JSONL chat, a self-check gate before
+asking questions, full-text search, and an auto-responder/resolver).
+
+⚠️ **This is NOT the final version.** The full Colmeia is private and
+runs 24/7. Measured on 2026-12-24, the private system holds **599 memory
+cards (45 MB of written knowledge)**, **369 automation sectors**,
+**378 scheduled jobs**, and **24 GB** of automations. All examples in
+this edition are fictional; no real data from the private system is
+included.
+
+Author: **Hiago Pressidone** (Marataízes, ES, Brazil), system architect,
+built with his assistant **Muse** (Meta) — https://github.com/hiagopressidone
