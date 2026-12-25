@@ -1,0 +1,33 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Segredos — NUNCA versione credenciais
+.env
+*.key
+*.pem
+credentials*
+*secret*
+
+# Arquivos gerados em tempo de execução (exemplos)
+# Descomente se não quiser versionar o histórico do seu fórum:
+# forum-dos-robos/chat.jsonl
+# forum-dos-robos/estado.json
+
+# Mídia pesada
+*.mp4
+*.mp3
+*.wav
+*.zip
