@@ -13,13 +13,13 @@ e são suficientes para conferir que a operação existe e funciona.
 
 ## 1. Escala medida da versão completa (privada)
 
-Medição feita no sistema real em **2026-12-24**:
+Medição feita no sistema real em **2026-12-26**:
 
 | Medida | Valor medido |
 |---|---|
-| Cartas no Cérebro (arquivos `.md` na raiz da memória) | **599 cartas** (2.043 arquivos de memória no total) |
-| Tamanho do Cérebro | **45 MB** de conhecimento escrito |
-| Setores e frentes de automação | **369 pastas** de setores/rotinas |
+| Cartas no Cérebro (arquivos `.md` na raiz da memória) | **661 cartas** |
+| Tamanho do Cérebro | **54 MB** de conhecimento escrito |
+| Setores e frentes de automação | **388 pastas** de setores/rotinas |
 | Jobs agendados (tarefas que rodam sozinhas) | **378 jobs** |
 | Tamanho total das automações | **24 GB** |
 

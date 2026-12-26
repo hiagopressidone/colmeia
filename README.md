@@ -107,6 +107,8 @@ Detalhes em [`docs/COMO-FUNCIONA.md`](docs/COMO-FUNCIONA.md) e
 ```
 colmeia/
 ├── README.md              ← você está aqui
+├── CHANGELOG.md           ← novidades e evolução do projeto
+├── CASO-REAL-OPERACAO.md  ← a operação real por trás do esqueleto
 ├── AUTORIA.md             ← autoria do sistema
 ├── PROVAS.md              ← provas reais e verificáveis da operação
 ├── SOUL.md                ← template: persona do presidente
@@ -139,13 +141,13 @@ Este repositório é **só o esqueleto**: os templates, o modelo de memória
 e o mecanismo do fórum. A **versão final da Colmeia é privada** e roda
 24 horas por dia, com a memória completa, centenas de automações e a
 cadeia de selos inteira em operação. Para dar a dimensão real, os números
-abaixo foram **medidos** no sistema completo em 2026-12-24:
+abaixo foram **medidos** no sistema completo em 2026-12-26:
 
 | A versão final (privada) hoje tem | Medido |
 |---|---|
-| Cartas no Cérebro (arquivos `.md` na raiz da memória) | **599 cartas** (2.043 arquivos de memória no total) |
-| Tamanho do Cérebro | **45 MB** de conhecimento escrito |
-| Setores e frentes de automação | **369 pastas** de setores/rotinas |
+| Cartas no Cérebro (arquivos `.md` na raiz da memória) | **661 cartas** |
+| Tamanho do Cérebro | **54 MB** de conhecimento escrito |
+| Setores e frentes de automação | **388 pastas** de setores/rotinas |
 | Jobs agendados (tarefas que rodam sozinhas) | **378 jobs** |
 | Tamanho total das automações | **24 GB** |
 
@@ -192,9 +194,8 @@ map, and a working stdlib-only Python implementation of the agent forum
 asking questions, full-text search, and an auto-responder/resolver).
 
 ⚠️ **This is NOT the final version.** The full Colmeia is private and
-runs 24/7. Measured on 2026-12-24, the private system holds **599 memory
-cards (45 MB of written knowledge)**, **369 automation sectors**,
-**378 scheduled jobs**, and **24 GB** of automations. All examples in
+runs 24/7. Measured on 2026-12-26, the private system holds **661 memory
+cards (54 MB of written knowledge)** and **388 automation sectors**. All examples in
 this edition are fictional; no real data from the private system is
 included.
 
