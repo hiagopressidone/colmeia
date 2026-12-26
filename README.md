@@ -102,6 +102,17 @@ Detalhes em [`docs/COMO-FUNCIONA.md`](docs/COMO-FUNCIONA.md) e
 [`docs/COMO-USAR.md`](docs/COMO-USAR.md). Dúvidas frequentes em
 [`docs/FAQ.md`](docs/FAQ.md).
 
+**Ferramentas reais incluídas** (usadas na operação, não são exemplos):
+o [`ferramentas/pre-voo.py`](ferramentas/pre-voo.py), que confere um
+vídeo antes da publicação (duração, resolução, vertical, loudness) e
+emite o selo de pré-voo; e o [`ponte/empacotar.py`](ponte/empacotar.py),
+que empacota entregas entre contas com manifesto de checksums MD5 —
+na Colmeia, relato não é prova: checksum é. As lições que essas
+ferramentas carregam estão em
+[`cerebro/ERROS-E-LICOES-PUBLICO.md`](cerebro/ERROS-E-LICOES-PUBLICO.md)
+e as regras que elas obedecem, em
+[`docs/REGRAS-DE-OURO.md`](docs/REGRAS-DE-OURO.md).
+
 ## Estrutura da pasta
 
 ```
@@ -129,9 +140,14 @@ colmeia/
 ├── setores/               ← mapa de setores e carta-modelo
 │   ├── MAPA-DE-SETORES.md
 │   └── CARTA-MODELO-DE-SETOR.md
+├── ferramentas/
+│   └── pre-voo.py         ← conferência técnica de vídeo antes de publicar
+├── ponte/
+│   └── empacotar.py       ← empacota entregas com manifesto MD5 (Ponte de Comando)
 └── docs/
     ├── COMO-FUNCIONA.md   ← arquitetura completa
     ├── COMO-USAR.md       ← guia de uso passo a passo
+    ├── REGRAS-DE-OURO.md  ← as 12 regras que sustentam a operação
     └── FAQ.md
 ```
 

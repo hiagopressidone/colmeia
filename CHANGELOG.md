@@ -4,6 +4,11 @@ A evolução do projeto, registrada. A versão completa é privada; esta
 edição pública acompanha os marcos que podem ser mostrados.
 
 ## 2026-12-26
+- **Ferramentas reais publicadas**: `ferramentas/pre-voo.py`
+  (conferência técnica de vídeo com selo de pré-voo, testada na
+  operação) e `ponte/empacotar.py` (entregas com manifesto MD5).
+- Publicados `docs/REGRAS-DE-OURO.md` (as 12 regras da operação) e
+  `cerebro/ERROS-E-LICOES-PUBLICO.md` (10 lições reais de produção).
 - Números medidos da operação completa atualizados: **661 cartas** no
   Cérebro, **54 MB** de conhecimento escrito, **388 frentes** de automação.
 - Publicado o caso real de operação (`CASO-REAL-OPERACAO.md`): as páginas
