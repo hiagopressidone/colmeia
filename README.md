@@ -28,12 +28,15 @@ de conhecimento, quantos setores, travas, skills e automações ativas.
   — a tabela de parâmetros medidos e a seção **"O que foi atualizado"**,
   com o que entrou de novo no sistema a cada dia.
 - **Meça o seu também:** [`COMO-MEDIR-O-NIVEL-DO-CEREBRO-DA-SUA-IA.md`](COMO-MEDIR-O-NIVEL-DO-CEREBRO-DA-SUA-IA.md)
-  — a régua pública para comparar o nível do cérebro de qualquer IA
-  (Aprendiz → Operária → Especialista → Mestra → Lendária).
+  — guia corrigido com dados externos citados (arquiteturas, benchmarks
+  e modelos de maturidade) e, separada deles, a **régua interna da
+  Colmeia** (Aprendiz → Operária → Especialista → Mestra → Lendária).
+  A régua interna é uma convenção nossa, não padrão de mercado.
 
 **Medição de 2026-12-28:** 764 cartas · 64 MB de memória · 234 cartas
-de setor · 32 travas · 12 skills · 391 automações ativas → nível geral
-**Mestra** (5 dos 7 parâmetros já em Lendária).
+de setor · 32 travas · 12 skills · 391 automações ativas → **nível
+interno Mestra pela régua interna da Colmeia**, com os parâmetros
+medidos ao lado. Não é uma nota de benchmark externo.
 
 **O que foi atualizado hoje (2026-12-28):** o funil de amostra grátis
 virou padrão nos 4 produtos do site (a pessoa testa de graça antes de
