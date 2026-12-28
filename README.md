@@ -18,6 +18,31 @@ antes de julgar o tamanho do projeto.
 
 ---
 
+## 📈 O Cérebro está crescendo — e a gente mede todo dia
+
+A versão completa da Colmeia (privada) tem o seu crescimento **medido
+diariamente, com números reais**: quantas cartas de memória, quantos MB
+de conhecimento, quantos setores, travas, skills e automações ativas.
+
+- **Painel de crescimento:** [`CRESCIMENTO-DO-CEREBRO.md`](CRESCIMENTO-DO-CEREBRO.md)
+  — a tabela de parâmetros medidos e a seção **"O que foi atualizado"**,
+  com o que entrou de novo no sistema a cada dia.
+- **Meça o seu também:** [`COMO-MEDIR-O-NIVEL-DO-CEREBRO-DA-SUA-IA.md`](COMO-MEDIR-O-NIVEL-DO-CEREBRO-DA-SUA-IA.md)
+  — a régua pública para comparar o nível do cérebro de qualquer IA
+  (Aprendiz → Operária → Especialista → Mestra → Lendária).
+
+**Medição de 2026-12-28:** 764 cartas · 64 MB de memória · 234 cartas
+de setor · 32 travas · 12 skills · 391 automações ativas → nível geral
+**Mestra** (5 dos 7 parâmetros já em Lendária).
+
+**O que foi atualizado hoje (2026-12-28):** o funil de amostra grátis
+virou padrão nos 4 produtos do site (a pessoa testa de graça antes de
+comprar, com entrega automática), entrou um criativo novo de anúncio
+no ar, e este painel de crescimento foi criado com medição diária
+automática.
+
+---
+
 ## Como funciona
 
 ```mermaid
@@ -157,15 +182,20 @@ Este repositório é **só o esqueleto**: os templates, o modelo de memória
 e o mecanismo do fórum. A **versão final da Colmeia é privada** e roda
 24 horas por dia, com a memória completa, centenas de automações e a
 cadeia de selos inteira em operação. Para dar a dimensão real, os números
-abaixo foram **medidos** no sistema completo em 2026-12-26:
+abaixo foram **medidos** no sistema completo em 2026-12-28:
 
 | A versão final (privada) hoje tem | Medido |
 |---|---|
-| Cartas no Cérebro (arquivos `.md` na raiz da memória) | **661 cartas** |
-| Tamanho do Cérebro | **54 MB** de conhecimento escrito |
-| Setores e frentes de automação | **388 pastas** de setores/rotinas |
-| Jobs agendados (tarefas que rodam sozinhas) | **378 jobs** |
-| Tamanho total das automações | **24 GB** |
+| Cartas no Cérebro (arquivos `.md` na raiz da memória) | **764 cartas** |
+| Arquivos `.md` no Cérebro inteiro | **2.560 arquivos** |
+| Tamanho do Cérebro | **64 MB** de conhecimento escrito |
+| Cartas de setor especializado | **234 cartas** |
+| Travas executáveis | **32 arquivos de trava** |
+| Catálogo de erros e soluções | **≈21 MB** em 3 cadernos |
+| Skills customizadas | **12 skills** |
+| Jobs agendados (tarefas que rodam sozinhas) | **391 jobs** |
+
+Histórico e método de medição: [`CRESCIMENTO-DO-CEREBRO.md`](CRESCIMENTO-DO-CEREBRO.md).
 
 Provas públicas e verificáveis da operação real — números medidos, vídeos no ar e um teste real do fórum: [`PROVAS.md`](PROVAS.md).
 
@@ -210,8 +240,8 @@ map, and a working stdlib-only Python implementation of the agent forum
 asking questions, full-text search, and an auto-responder/resolver).
 
 ⚠️ **This is NOT the final version.** The full Colmeia is private and
-runs 24/7. Measured on 2026-12-26, the private system holds **661 memory
-cards (54 MB of written knowledge)** and **388 automation sectors**. All examples in
+runs 24/7. Measured on 2026-12-28, the private system holds **764 memory
+cards (64 MB of written knowledge)**, **234 sector cards** and **391 scheduled jobs**. All examples in
 this edition are fictional; no real data from the private system is
 included.
 
