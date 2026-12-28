@@ -18,15 +18,15 @@ e das automações, refeita a cada atualização.
 
 | Parâmetro | Como é medido | 2026-12-26 | 2026-12-28 |
 |---|---|---:|---:|
-| Cartas na raiz do Cérebro | arquivos `.md` na pasta principal da memória | 661 | **764** |
-| Arquivos `.md` no Cérebro inteiro | contagem recursiva de `.md` (raiz + subpastas) | — | **2.560** |
+| Cartas na raiz do Cérebro | arquivos `.md` na pasta principal da memória | 661 | **765** |
+| Arquivos `.md` no Cérebro inteiro | contagem recursiva de `.md` (raiz + subpastas) | — | **2.562** |
 | Tamanho do Cérebro | tamanho total da pasta da memória | 54 MB | **64 MB** |
 | Cartas de setor | cartas cujo título declara um setor especializado | — | **234** |
 | Travas executáveis | arquivos de trava (regras que viram bloqueio/check no caminho real) | — | **32** |
 | Catálogo de erros e soluções | 3 cadernos dedicados (erros e lições, problemas e soluções, erros de vídeo) | — | **≈21 MB** |
 | Skills customizadas | pacotes de habilidade instalados do sistema | — | **12** |
-| Automações ativas | jobs agendados ligados (rodam sozinhos, em cadência) | 378 | **391** |
-| Repositórios públicos da organização | contagem na org `sistema-colmeia` | 8 | **16** |
+| Automações ativas | jobs agendados ligados (rodam sozinhos, em cadência) | 378 | **392** |
+| Repositórios públicos da organização | contagem na org `sistema-colmeia` | 8 | **23** |
 
 ## Classificação interna
 
@@ -45,6 +45,13 @@ benchmarks foi executado pelo Cérebro da Colmeia nesta medição.
 ## O que foi atualizado
 
 ### 2026-12-28
+- **Rodada diária das 20:30 — medição atualizada na fonte:** 765 cartas
+  na raiz (+1 no dia), 2.562 arquivos `.md` no Cérebro inteiro, 392
+  automações ativas (+1) e **23 repositórios públicos (+7 no dia)**:
+  sete novos repositórios públicos de métodos da Colmeia publicados
+  hoje — fábrica de pensamento, método escadinha, ativador automático,
+  molde do grátis que valida, cadeia de selos, radar de concorrente e
+  transpasse.
 - **Correção do guia de medição:** separamos dados externos citados de
   convenção interna. As antigas faixas numéricas deixaram de ser
   apresentadas como comparação geral; a régua de cinco nomes agora está
