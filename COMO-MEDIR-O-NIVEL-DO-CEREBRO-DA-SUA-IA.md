@@ -1,130 +1,292 @@
-# 🧠 Como medir o nível de "inteligência" do cérebro da sua IA
+# 🧠 Como medir a memória de uma IA — dados externos e a nossa régua interna
 
-Toda IA conversa bem por alguns minutos. A diferença entre um chatbot
-esquecido e um sistema que **melhora todo dia** não está no modelo —
-está no **cérebro** que você constrói em volta dele: a memória durável,
-as regras que viram trava, os erros que viram lição e as automações
-que trabalham sozinhas.
+> **Correção pública — 2026-12-28.** A primeira versão deste guia apresentou
+> faixas numéricas de Aprendiz a Lendária como se fossem uma régua geral de
+> comparação. Isso estava errado: aqueles cortes eram uma convenção interna
+> da Colmeia e não tinham base externa pesquisada. Corrigimos este arquivo
+> para separar, sem misturar:
+>
+> - **(A) dados reais externos**, cada um com fonte e link; e
+> - **(B) a régua interna da Colmeia**, criada por nós apenas para acompanhar
+>   a evolução do nosso próprio sistema.
+>
+> A régua interna **não é padrão de mercado, benchmark oficial nem medida
+> universal de inteligência**.
 
-Este guia ensina a **medir** esse cérebro com parâmetros objetivos,
-para você comparar o seu sistema com qualquer outro (inclusive com a
-Colmeia) usando a mesma régua. Sem achismo: cada parâmetro tem um
-jeito concreto de contar.
+## A conclusão honesta da pesquisa
 
-## Os 7 parâmetros
+Nas fontes primárias e oficiais consultadas, encontramos benchmarks,
+arquiteturas e modelos de maturidade — mas **nenhum padrão universal que
+converta quantidade de arquivos, MB, skills ou automações em um “nível de
+inteligência”**.
 
-### 1. Cartas de memória
-Quantos arquivos de conhecimento durável o sistema tem (um arquivo por
-assunto: regras, decisões, perfis, métodos). É a "quantidade de
-memória" que sobrevive entre conversas.
-**Como medir:** conte os arquivos de texto/Markdown da pasta principal
-da memória da sua IA.
+Portanto:
 
-### 2. Tamanho da memória (MB)
-O peso total desse conhecimento escrito. Poucos arquivos gigantes
-valem menos que muitos arquivos focados, mas o tamanho mostra o volume
-de experiência registrada.
-**Como medir:** tamanho total da pasta da memória.
+- contar arquivos e medir tamanho serve como **inventário**;
+- arquitetura mostra **como** a memória está organizada;
+- benchmark mede **desempenho em tarefas definidas**;
+- modelo de maturidade descreve **escopo de operação e orquestração**;
+- nenhum desses elementos, sozinho, prova “inteligência”.
 
-### 3. Setores especializados
-Quantas áreas do trabalho têm carta própria com papel, entradas,
-saídas e limites definidos (produção, qualidade, custos, pesquisa...).
-Setor é o que transforma "a IA faz de tudo" em "cada parte sabe o
-próprio ofício".
-**Como medir:** conte as cartas que declaram um setor/função
-especializada.
-
-### 4. Travas executáveis
-Regras que **não são só texto**: viraram bloqueio, checklist ou script
-no caminho real do trabalho, de modo que o erro não passa nem quando
-ninguém está olhando. Regra que só está escrita morre em 1–2 dias;
-trava é regra que o sistema é obrigado a obedecer.
-**Como medir:** conte os arquivos/scripts de trava ativos.
-
-### 5. Catálogo de erros e soluções
-O caderno onde cada erro cometido vira um par problema → solução, para
-nunca repetir o mesmo erro duas vezes. É o parâmetro que mais separa
-um sistema que aprende de um que só conversa.
-**Como medir:** tamanho (MB) dos arquivos dedicados a erros/lições.
-
-### 6. Skills (habilidades instaladas)
-Procedimentos completos empacotados que a IA executa sob demanda
-(pesquisar, produzir, conferir, publicar...). Skill é capacidade
-instalada, não improviso.
-**Como medir:** conte os pacotes de skill do sistema.
-
-### 7. Automações ativas
-Trabalhos agendados que rodam sozinhos, em cadência (vigias, entregas,
-medições, sincronizações). Automação é o que faz o sistema trabalhar
-enquanto você dorme.
-**Como medir:** conte os jobs/tarefas agendadas ligadas.
-
-> **Parâmetro-bônus — prova:** além de contar, pergunte *como o sistema
-> prova o que fez*. Sistema maduro não entrega relato: entrega arquivo,
-> checksum, registro com data. Se a sua IA só "diz que fez", ela está
-> um nível abaixo do que os números sugerem.
-
-## A régua de níveis
-
-Some os parâmetros e veja onde o seu cérebro cai. O **nível geral é a
-faixa mais baixa entre os parâmetros centrais** — um cérebro é tão
-forte quanto o seu parâmetro mais fraco.
-
-| Parâmetro | 🌱 Aprendiz | 🐝 Operária | 🔧 Especialista | 👑 Mestra | ⭐ Lendária |
-|---|---|---|---|---|---|
-| Cartas de memória | < 50 | 50–199 | 200–499 | 500–999 | 1.000+ |
-| Tamanho da memória | < 1 MB | 1–9 MB | 10–29 MB | 30–59 MB | 60 MB+ |
-| Setores especializados | 0 | 1–19 | 20–79 | 80–149 | 150+ |
-| Travas executáveis | 0 | 1–4 | 5–14 | 15–24 | 25+ |
-| Catálogo de erros | 0 | < 1 MB | 1–4 MB | 5–14 MB | 15 MB+ |
-| Skills instaladas | 0 | 1–3 | 4–8 | 9–15 | 16+ |
-| Automações ativas | 0 | 1–20 | 21–100 | 101–300 | 300+ |
-
-### O que cada nível significa na prática
-
-- **🌱 Aprendiz** — a IA tem anotações, mas esquece entre sessões,
-  repete erros e depende de você lembrar de tudo.
-- **🐝 Operária** — já existe memória organizada e as primeiras
-  automações; o sistema trabalha, mas ainda tropeça nos mesmos erros.
-- **🔧 Especialista** — setores definidos, catálogo de erros em uso,
-  skills instaladas: o sistema executa fluxos inteiros com pouca
-  supervisão.
-- **👑 Mestra** — travas executáveis nos fluxos principais, centenas de
-  automações, prova registrada das entregas: o sistema se corrige
-  sozinho na maioria dos casos.
-- **⭐ Lendária** — memória extensa e viva, erros catalogados em volume,
-  automação em escala e melhoria contínua medida: o cérebro cresce
-  todo dia e **prova** que cresceu.
-
-## Como subir de nível (o caminho, em ordem)
-
-1. **Memória em arquivos, um por assunto** — nunca dependa do histórico
-   da conversa; conversa acaba, arquivo fica.
-2. **Índice vivo** — um arquivo-mapa que aponta onde está cada coisa;
-   sem índice, memória grande vira bagunça.
-3. **Erro virou lição escrita na hora** — errou, registra o par
-   problema → solução no mesmo dia.
-4. **Regra importante vira trava** — saiu do texto e entrou no caminho
-   (checklist, script, bloqueio).
-5. **Setores com carta própria** — cada frente de trabalho com papel e
-   limites escritos.
-6. **Skills dos fluxos repetidos** — fez 3 vezes na mão, vira skill.
-7. **Automação com cadência** — o que é periódico roda sozinho, e o
-   resultado é medido.
-8. **Medição diária do próprio cérebro** — meça os 7 parâmetros, compare
-   com ontem e registre o delta. O que não é medido não cresce.
-
-## Onde a Colmeia está hoje
-
-Medição de **2026-12-28** (detalhes e método em
-[`CRESCIMENTO-DO-CEREBRO.md`](CRESCIMENTO-DO-CEREBRO.md)):
-764 cartas · 64 MB · 234 setores · 32 travas · ≈21 MB de catálogo de
-erros · 12 skills · 391 automações ativas → **nível geral MESTRA**,
-com 5 dos 7 parâmetros já em Lendária.
-
-Mede o seu, compara, e volta amanhã: aqui o painel atualiza todo dia.
+Também não tratamos unidades diferentes como equivalentes: um documento de
+um corpus RAG, uma carta de memória, um bloco em contexto e um token são
+coisas diferentes.
 
 ---
 
-*Guia público do Sistema Colmeia — ensina o método de medição; o
-conteúdo interno do Cérebro da Colmeia é privado.*
+## A. O que os dados reais externos mostram
+
+### 1. Tipos de memória: semântica, episódica e procedural
+
+A documentação oficial do LangGraph distingue memória de curto prazo
+(limitada à conversa/thread) de memória de longo prazo (mantida entre
+sessões). Para a memória de longo prazo, ela usa três tipos:
+
+| Tipo | O que guarda | Exemplo em agente |
+|---|---|---|
+| Semântica | fatos | fatos sobre uma pessoa ou projeto |
+| Episódica | experiências | ações e acontecimentos passados |
+| Procedural | instruções e regras | prompt/instruções do agente |
+
+**Como isso ajuda a medir:** antes de contar volume, verifique se o sistema
+separa fatos, experiências e procedimentos — ou se mistura tudo em um bloco
+sem estrutura.
+
+Fonte: [LangChain/LangGraph — Memory overview](https://docs.langchain.com/oss/python/concepts/memory)
+
+### 2. Arquitetura em camadas: contexto pequeno, arquivo pesquisável
+
+O MemGPT propõe “virtual context management”: uma parte pequena fica no
+contexto principal e o restante fica em armazenamento externo, de onde pode
+ser buscado e trazido quando necessário. A arquitetura separa contexto
+principal, armazenamento de recordação e armazenamento de arquivo.
+
+No teste **Deep Memory Retrieval** publicado pelos autores, os resultados
+foram:
+
+| Modelo-base | Sem MemGPT | Com MemGPT |
+|---|---:|---:|
+| GPT-3.5 Turbo | 38,7% | 66,9% |
+| GPT-4 | 32,1% | 92,5% |
+| GPT-4 Turbo | 35,3% | 93,4% |
+
+Esses números pertencem à tarefa, aos modelos e ao protocolo daquele
+artigo. Eles mostram que arquitetura e recuperação importam naquele teste;
+**não viram uma régua geral para classificar outros sistemas**.
+
+Fonte: [Packer et al. — MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/html/2310.08560)
+
+### 3. Limites operacionais publicados pelo Letta
+
+A documentação atual do Letta publica recomendações concretas para suas
+próprias abstrações:
+
+| Abstração | Recomendação/limite publicado |
+|---|---|
+| Memory Blocks | recomendado abaixo de 50 mil caracteres; recomendado abaixo de 20 blocos por agente |
+| Files | limite de 5 MB; recomendado abaixo de 100 arquivos por agente |
+| Archival Memory | passagens de 300 tokens; quantidade ilimitada |
+| External RAG | ilimitado; a documentação usa RAG externo no exemplo de milhões de documentos |
+
+Esses são **parâmetros de produto do Letta**, não uma tabela universal de
+maturidade. Eles são úteis porque mostram uma decisão real de arquitetura:
+pouca informação crítica pode ficar sempre em contexto; volumes maiores
+precisam ser arquivados e recuperados sob demanda.
+
+Fonte: [Letta Docs — Context hierarchy](https://docs.letta.com/v1-sdk/memory/context-hierarchy)
+
+### 4. LoCoMo: memória longa se mede por tarefas, não só por tamanho
+
+O LoCoMo avalia memória conversacional de muito longo prazo com perguntas,
+resumo de eventos e geração de diálogo. O artigo descreve 10 diálogos muito
+longos, com média de aproximadamente 600 turnos e 16 mil tokens por
+conversa, distribuídos em até 32 sessões.
+
+Os autores relatam que modelos de contexto longo e RAG melhoraram o QA em
+12–20%, mas continuaram 36% abaixo do nível humano no conjunto relatado —
+e 41% abaixo no raciocínio temporal.
+
+**Como isso ajuda a medir:** uma base grande precisa ser testada em
+perguntas de uma etapa, várias etapas, tempo, causalidade e perguntas
+adversariais. Volume sem teste não demonstra recuperação correta.
+
+Fonte: [Maharana et al. — Evaluating Very Long-Term Conversational Memory of LLM Agents](https://aclanthology.org/2024.acl-long.747.pdf)
+
+### 5. LongMemEval: cinco capacidades observáveis
+
+O LongMemEval contém 500 perguntas criadas para avaliar:
+
+1. extração de informação;
+2. raciocínio entre sessões;
+3. raciocínio temporal;
+4. atualização de conhecimento;
+5. abstenção quando a informação não existe.
+
+Ele oferece duas configurações: **LongMemEval-S**, com aproximadamente
+115 mil tokens por problema, e **LongMemEval-M**, com 500 sessões e cerca
+de 1,5 milhão de tokens. O artigo relata queda de 30–60% de LLMs de contexto
+longo na configuração S.
+
+**Como isso ajuda a medir:** em vez de perguntar apenas “quantos arquivos
+existem?”, teste se o sistema encontra, combina, atualiza, situa no tempo
+e reconhece quando não sabe.
+
+Fonte: [Wu et al. — LongMemEval, ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/file/d813d324dbf0598bbdc9c8e79740ed01-Paper-Conference.pdf)
+
+### 6. Escala de corpus RAG: maior não significa automaticamente melhor
+
+Um estudo controlado sobre o EnterpriseRAG-Bench variou o corpus em 28
+níveis aninhados, de **1.144 documentos / 1,7 milhão de tokens** até
+**511.959 documentos / aproximadamente 601 milhões de tokens**, mantendo
+perguntas e documentos adversariais fixos.
+
+O estudo encontrou uma virada dependente da escala: o File-System Agent
+liderava nos níveis menores, mas o BM25 passou à frente por volta de
+**10 milhões de tokens do corpus** e liderou nos níveis maiores
+compartilhados. A conclusão publicada não é “maior é melhor”; é que a
+estratégia de descoberta precisa mudar conforme o corpus cresce.
+
+**Como isso ajuda a medir:** registre documentos e tokens como escala do
+teste, mas avalie também precisão, custo de consulta e latência. Não
+compare diretamente esses documentos com cartas de memória de outro
+sistema.
+
+Fonte: [Wang et al. — BM25 Wins at Scale](https://arxiv.org/html/2607.26497)
+
+### 7. Maturidade de agentes: a Salesforce mede orquestração, não MB
+
+O modelo de maturidade agentic da Salesforce vai do Nível 0 ao Nível 4:
+
+| Nível Salesforce | Escopo publicado |
+|---|---|
+| 0 | regras fixas e tarefas repetitivas |
+| 1 | agentes de recuperação de informação |
+| 2 | orquestração simples em um domínio |
+| 3 | orquestração complexa em vários domínios |
+| 4 | orquestração multiagente |
+
+É um **modelo de fornecedor**, útil como referência de escopo operacional.
+Ele não classifica tamanho de memória nem transforma automação em pontos
+de inteligência.
+
+Fonte: [Salesforce — Agentic Maturity Model](https://www.salesforce.com/au/news/stories/agentic-maturity-model/?bc=OTH)
+
+---
+
+## Como medir sem inventar uma régua universal
+
+Use quatro blocos separados:
+
+### 1. Inventário — o que existe
+
+Conte e publique o método:
+
+- arquivos/cartas de memória;
+- tamanho total, sem converter MB em inteligência;
+- documentos ou registros, deixando claro o que conta como um item;
+- skills/procedimentos;
+- automações ativas;
+- data e ferramenta da medição.
+
+### 2. Arquitetura — como está organizado
+
+Verifique:
+
+- existe memória durável entre sessões?
+- fatos, experiências e procedimentos estão separados?
+- o que fica em contexto, o que fica arquivado e o que é buscado?
+- há índice, busca e paginação?
+- fatos novos atualizam registros antigos ou apenas acumulam cópias?
+
+### 3. Desempenho — o que o sistema acerta
+
+Crie perguntas próprias e registre o resultado. As cinco capacidades do
+LongMemEval são um roteiro externo útil: extração, várias sessões, tempo,
+atualização e abstenção. Declare conjunto, modelo, protocolo e data. Sem
+isso, não apresente uma nota como benchmark.
+
+### 4. Operação e prova — como trabalha e como demonstra
+
+Verifique:
+
+- regras viraram checklist, script ou bloqueio no caminho real?
+- erros geram correções e mudanças de procedimento?
+- há automações e registros de execução?
+- cada entrega tem arquivo, data, checksum ou outra prova verificável?
+- agentes especializados coordenam vários domínios com supervisão?
+
+---
+
+## B. Régua interna da Colmeia
+
+Os nomes **Aprendiz, Operária, Especialista, Mestra e Lendária são nossos**.
+Eles servem para acompanhar a evolução da Colmeia ao longo do tempo, não
+para declarar que outro sistema é melhor ou pior.
+
+A nova versão da régua **não usa cortes numéricos de arquivos, MB, skills
+ou jobs**. Volume entra apenas como inventário ao lado da classificação.
+As faixas abaixo usam capacidades observáveis. A correspondência com tipos
+de memória vem da taxonomia do LangGraph; as dimensões de teste vêm do
+LongMemEval; a referência de orquestração vem do modelo da Salesforce.
+A decisão de agrupar essas referências nestes cinco nomes é uma
+**convenção interna da Colmeia**.
+
+| Faixa interna | Critério observável |
+|---|---|
+| 🌱 **Aprendiz** | A memória útil está principalmente na sessão ou em anotações soltas. Não há separação clara entre fatos, experiências e procedimentos, nem recuperação confiável entre sessões. |
+| 🐝 **Operária** | Existe memória durável entre sessões e recuperação deliberada de pelo menos fatos **ou** procedimentos. Experiências podem existir como histórico bruto; atualização e verificação ainda são irregulares. |
+| 🔧 **Especialista** | Fatos, experiências e procedimentos estão identificáveis como memória semântica, episódica e procedural. Há índice/busca, rotina de atualização e caminho para transformar erro em lição procedural. |
+| 👑 **Mestra** | Além da faixa anterior: registros têm procedência e data quando isso importa; correções substituem ou marcam versões antigas; há regras contra inventar resposta; verificações recorrentes e provas independentes acompanham entregas e automações. |
+| ⭐ **Lendária** | Além da faixa anterior: o sistema mantém uma avaliação repetível do próprio desempenho — perguntas, protocolo, resultados e falhas registrados — e opera fluxos multiagente/multidomínio com governança e auditoria. Reservamos este nome para quando essa prova de desempenho existir; tamanho sozinho nunca promove para esta faixa. |
+
+### O que não fazemos mais
+
+- Não somamos pontos por quantidade de arquivos ou MB.
+- Não dizemos que uma faixa equivale a um benchmark externo sem ter
+  executado esse benchmark.
+- Não chamamos a régua interna de “régua pública oficial”.
+- Não usamos a classificação para prometer inteligência, receita ou
+  resultado que não foi medido.
+
+## Onde a Colmeia se coloca — somente pela régua interna
+
+Medição local de **2026-12-28**: 764 cartas na raiz · 2.560 arquivos `.md`
+no Cérebro · 64 MB · 234 cartas de setor · 32 travas · aproximadamente
+21 MB de catálogo de erros · 12 skills · 391 automações ativas.
+
+**Classificação interna atual: MESTRA.**
+
+Motivo, pela nossa régua: o sistema mantém memória durável separada por
+cartas e setores, procedimentos e travas, catálogo de erros, automações,
+medições e provas registradas. **Não estamos declarando uma nota em
+LoCoMo ou LongMemEval**: nenhum desses benchmarks foi executado pelo
+Cérebro da Colmeia nesta medição. Por isso não usamos a faixa interna
+Lendária, que passa a exigir avaliação repetível de desempenho.
+
+Detalhes e histórico das medições locais:
+[`CRESCIMENTO-DO-CEREBRO.md`](CRESCIMENTO-DO-CEREBRO.md).
+
+---
+
+## Fontes consultadas
+
+- LangChain/LangGraph — *Memory overview*:
+  https://docs.langchain.com/oss/python/concepts/memory
+- Letta — *Context hierarchy*:
+  https://docs.letta.com/v1-sdk/memory/context-hierarchy
+- Packer et al. — *MemGPT: Towards LLMs as Operating Systems*:
+  https://arxiv.org/html/2310.08560
+- Maharana et al. — *Evaluating Very Long-Term Conversational Memory of
+  LLM Agents* (LoCoMo):
+  https://aclanthology.org/2024.acl-long.747.pdf
+- Wu et al. — *LongMemEval: Benchmarking Chat Assistants on Long-Term
+  Interactive Memory*:
+  https://proceedings.iclr.cc/paper_files/paper/2025/file/d813d324dbf0598bbdc9c8e79740ed01-Paper-Conference.pdf
+- Wang et al. — *BM25 Wins at Scale: A Scaling Study of
+  Retrieval-Augmented Generation Paradigms*:
+  https://arxiv.org/html/2607.26497
+- Salesforce — *The Agentic Maturity Model*:
+  https://www.salesforce.com/au/news/stories/agentic-maturity-model/?bc=OTH
+
+*Guia público do Sistema Colmeia. Dados externos pertencem às suas fontes;
+a régua de cinco nomes é uma convenção interna da Colmeia.*
