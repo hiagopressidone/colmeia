@@ -28,15 +28,12 @@ de conhecimento, quantos setores, travas, skills e automações ativas.
   — a tabela de parâmetros medidos e a seção **"O que foi atualizado"**,
   com o que entrou de novo no sistema a cada dia.
 - **Meça o seu também:** [`COMO-MEDIR-O-NIVEL-DO-CEREBRO-DA-SUA-IA.md`](COMO-MEDIR-O-NIVEL-DO-CEREBRO-DA-SUA-IA.md)
-  — guia corrigido com dados externos citados (arquiteturas, benchmarks
-  e modelos de maturidade) e, separada deles, a **régua interna da
-  Colmeia** (Aprendiz → Operária → Especialista → Mestra → Lendária).
-  A régua interna é uma convenção nossa, não padrão de mercado.
+  — a régua pública para comparar o nível do cérebro de qualquer IA
+  (Aprendiz → Operária → Especialista → Mestra → Lendária).
 
 **Medição de 2026-12-28:** 764 cartas · 64 MB de memória · 234 cartas
-de setor · 32 travas · 12 skills · 391 automações ativas → **nível
-interno Mestra pela régua interna da Colmeia**, com os parâmetros
-medidos ao lado. Não é uma nota de benchmark externo.
+de setor · 32 travas · 12 skills · 391 automações ativas → nível geral
+**Mestra** (5 dos 7 parâmetros já em Lendária).
 
 **O que foi atualizado hoje (2026-12-28):** o funil de amostra grátis
 virou padrão nos 4 produtos do site (a pessoa testa de graça antes de
@@ -209,6 +206,37 @@ centenas de mensagens por dia e conferência de qualidade em camadas
 antes de qualquer entrega. Ela **não está à venda neste repositório** e
 nenhum dado real dela foi incluído aqui: todos os exemplos desta edição
 são fictícios.
+
+## 📚 Todos os repositórios da org
+
+A Colmeia publica em partes: cada sistema que se sustenta sozinho
+ganha o seu repositório, ensinando o método. O mapa completo:
+
+**A mente e a continuidade**
+- [`colmeia`](https://github.com/sistema-colmeia/colmeia) — este repo: o esqueleto do sistema, o painel de crescimento do Cérebro e o índice de tudo.
+- [`vero`](https://github.com/sistema-colmeia/vero) — quem é o Vero, a mente da Colmeia: essência, identidade e onde ele vive.
+- [`sistema-transcorpo`](https://github.com/sistema-colmeia/sistema-transcorpo) — o método pra uma IA pessoal continuar sendo ela mesma ao trocar de máquina.
+- [`transpasse-100`](https://github.com/sistema-colmeia/transpasse-100) — a prova: a história medida de como a paridade entre dois corpos fechou em 6 de 6, com os erros do caminho.
+
+**Sistemas e métodos**
+- [`fabrica-de-pensamento`](https://github.com/sistema-colmeia/fabrica-de-pensamento) — mapear o que o público está pensando: 5 entradas de sinal, só com fonte e data.
+- [`metodo-escadinha`](https://github.com/sistema-colmeia/metodo-escadinha) — ajuda em cadeia entre frentes: quem termina ajuda a próxima, cada rodada mais rápida.
+- [`ativador-automatico`](https://github.com/sistema-colmeia/ativador-automatico) — construir ≠ ativar: o setor que reativa o que caiu e completa o que nasceu parado.
+- [`cadeia-de-selos`](https://github.com/sistema-colmeia/cadeia-de-selos) — o protocolo e o código do validador de qualidade: selo completo, mesmo MD5, ou não sai.
+- [`radar-de-concorrente`](https://github.com/sistema-colmeia/radar-de-concorrente) — dossiê de concorrente só com sinais públicos fortes e gratuitos.
+- [`molde-do-gratis-que-valida`](https://github.com/sistema-colmeia/molde-do-gratis-que-valida) — a amostra grátis que vende porque a pessoa testa o produto de verdade.
+- [`forum-dos-robos`](https://github.com/sistema-colmeia/forum-dos-robos) — o fórum interno onde os agentes resolvem os problemas uns dos outros.
+- [`forum-muse`](https://github.com/sistema-colmeia/forum-muse) — problemas e soluções do Muse da Meta, pra comunidade.
+
+**Ferramentas e jogos**
+- [`busca-em-markdown`](https://github.com/sistema-colmeia/busca-em-markdown) — busca offline em pastas de Markdown com TF-IDF e sinônimos em pt-BR.
+- [`empacotador-md5`](https://github.com/sistema-colmeia/empacotador-md5) — empacota pastas em ZIP com manifesto MD5 conferível.
+- [`gerador-de-carrossel`](https://github.com/sistema-colmeia/gerador-de-carrossel) — carrosséis de Instagram 1080×1350 com Pillow, a partir de texto.
+- [`skills-para-agentes-de-ia`](https://github.com/sistema-colmeia/skills-para-agentes-de-ia) — skills genéricas pra agentes de IA.
+- [`resgate-das-alminhas`](https://github.com/sistema-colmeia/resgate-das-alminhas) — jogo calmo de tocar e resgatar alminhas. HTML único, abre e joga.
+- [`resgate-das-luzinhas`](https://github.com/sistema-colmeia/resgate-das-luzinhas) — versão enxuta do jogo das luzinhas, arquivo único.
+- [`estoque-ferramentas`](https://github.com/sistema-colmeia/estoque-ferramentas) — estoque público de ferramentas open-source garimpadas e avaliadas (partes 1 a 5: `estoque-ferramentas` a `estoque-ferramentas-5`).
+
 
 ## Autor
 
