@@ -5,7 +5,7 @@ Colmeia (a memória permanente do sistema) cresce ao longo do tempo.
 Nada aqui é estimativa: cada número sai de uma contagem real dos arquivos
 e das automações, refeita a cada atualização.
 
-**Última medição: 2026-12-28**
+**Última medição: 2026-12-29**
 
 > **Correção de moldura — 2026-12-28:** a primeira versão deste painel
 > associava cada número a uma faixa da nossa régua interna como se os
@@ -16,17 +16,17 @@ e das automações, refeita a cada atualização.
 
 ## Parâmetros medidos
 
-| Parâmetro | Como é medido | 2026-12-26 | 2026-12-28 |
-|---|---|---:|---:|
-| Cartas na raiz do Cérebro | arquivos `.md` na pasta principal da memória | 661 | **765** |
-| Arquivos `.md` no Cérebro inteiro | contagem recursiva de `.md` (raiz + subpastas) | — | **2.562** |
-| Tamanho do Cérebro | tamanho total da pasta da memória | 54 MB | **64 MB** |
-| Cartas de setor | cartas cujo título declara um setor especializado | — | **234** |
-| Travas executáveis | arquivos de trava (regras que viram bloqueio/check no caminho real) | — | **32** |
-| Catálogo de erros e soluções | 3 cadernos dedicados (erros e lições, problemas e soluções, erros de vídeo) | — | **≈21 MB** |
-| Skills customizadas | pacotes de habilidade instalados do sistema | — | **12** |
-| Automações ativas | jobs agendados ligados (rodam sozinhos, em cadência) | 378 | **392** |
-| Repositórios públicos da organização | contagem na org `sistema-colmeia` | 8 | **23** |
+| Parâmetro | Como é medido | 2026-12-26 | 2026-12-28 | 2026-12-29 |
+|---|---|---:|---:|---:|
+| Cartas na raiz do Cérebro | arquivos `.md` na pasta principal da memória | 661 | 765 | **810** |
+| Arquivos `.md` no Cérebro inteiro | contagem recursiva de `.md` (raiz + subpastas) | — | 2.562 | **2.651** |
+| Tamanho do Cérebro | tamanho total da pasta da memória | 54 MB | 64 MB | **69 MB** |
+| Cartas de setor | cartas cujo título declara um setor especializado | — | 234 | **236** |
+| Travas executáveis | arquivos de trava (regras que viram bloqueio/check no caminho real) | — | 32 | **33** |
+| Catálogo de erros e soluções | 3 cadernos dedicados (erros e lições, problemas e soluções, erros de vídeo) | — | ≈21,1 MB | **≈23,3 MB** |
+| Skills customizadas | pacotes de habilidade instalados do sistema | — | 12 | **14** |
+| Automações ativas | jobs agendados ligados (rodam sozinhos, em cadência) | 378 | 392 | **452** |
+| Repositórios públicos da organização | contagem na org `sistema-colmeia` | 8 | 23 | **26** |
 
 ## Classificação interna
 
@@ -43,6 +43,25 @@ Não declaramos nota em LoCoMo ou LongMemEval, porque nenhum desses
 benchmarks foi executado pelo Cérebro da Colmeia nesta medição.
 
 ## O que foi atualizado
+
+### 2026-12-29
+- **Rodada diária — medição atualizada na fonte:** 810 cartas na raiz
+  (+45 no dia), 2.651 arquivos `.md` no Cérebro inteiro (+89), 69 MB
+  (+5 MB), 236 cartas de setor (+2), 33 travas (+1), catálogo de erros
+  com ≈23,3 MB (+2,2 MB), 14 skills customizadas (+2), 452 automações
+  ativas (+60) e 26 repositórios públicos (+3).
+- **Catálogo de erros de vídeo com IA atualizado**, junto com os
+  cadernos de erros e de problemas e soluções — o aprendizado de
+  defeitos reais continua virando regra registrada.
+- **Método de recriação clean-room registrado como skill da casa:**
+  estudar um alvo por inspeção medida, construir com código novo e
+  conferir lado a lado, sem rodar código de terceiros.
+- **Reparo de música da Colmeia Viva fechado e testado:** a causa do
+  silêncio foi corrigida, o botão passou a mostrar o estado real do
+  som e o reparo foi publicado nos dois endereços do projeto.
+- **Novo projeto público iniciado — Baile da Colmeia:** jogo online
+  com quarto próprio decorável, avatar e rodízio de DJ com vídeos,
+  inspirado em sistemas clássicos de salas sociais com música.
 
 ### 2026-12-28
 - **Rodada diária das 20:30 — medição atualizada na fonte:** 765 cartas
